@@ -7,7 +7,7 @@
 # this line (scripts/loams/pin-build-tools.sh). Until its first build, this is
 # Neon's last public build-tools (the 77e22e4b build's, d4a4001a-bookworm),
 # mirrored byte for byte to ostrium-labs/neon-archive (NF1 Task 1; audit clean).
-ARG BUILD_TOOLS=ghcr.io/ostrium-labs/loams-postgres-build-tools@sha256:bb693814c219898fd506455b632ca3fa347fa6e1eb0c3da8d1eeda265fb20691
+ARG BUILD_TOOLS=ghcr.io/ostrium-labs/loams-postgres-build-tools@sha256:6fd35dd3b789c442e25fdb67daa125c6a0479043a536f11bfd0abff62b486c33
 ARG DEBIAN_VERSION=bookworm
 ARG DEBIAN_FLAVOR=${DEBIAN_VERSION}-slim
 
